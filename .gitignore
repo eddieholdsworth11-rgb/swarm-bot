@@ -1,0 +1,8 @@
+esp32Cam/firmware/build/
+esp32Cam/firmware/managed_components/
+esp32Cam/firmware/sdkconfig
+esp32Cam/firmware/compile_commands.json
+esp32Cam/firmware/main/app_config.h
+esp32Cam/captures/
+.DS_Store
+.claude/

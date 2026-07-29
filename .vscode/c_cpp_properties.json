@@ -1,0 +1,13 @@
+{
+    "configurations": [
+        {
+            "name": "ESP-IDF",
+            "compileCommands": "${workspaceFolder}/esp32Cam/firmware/build/compile_commands.json",
+            "browse": {
+                "path": ["${workspaceFolder}/esp32Cam/firmware/build"],
+                "limitSymbolsToIncludedHeaders": true
+            }
+        }
+    ],
+    "version": 4
+}
