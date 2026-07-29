@@ -4,5 +4,8 @@ esp32Cam/firmware/sdkconfig
 esp32Cam/firmware/compile_commands.json
 esp32Cam/firmware/main/app_config.h
 esp32Cam/captures/
+jetson/faces/
+jetson/face_model/
+jetson/__pycache__/
 .DS_Store
 .claude/
