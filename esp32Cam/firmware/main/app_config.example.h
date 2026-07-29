@@ -11,7 +11,7 @@
 #define WIFI_MAX_RETRY  10
 
 // ---- TCP server this streams to (fill in the receiving machine's LAN IP) ----
-#define SERVER_IP       "192.168.1.50"
+#define SERVER_IP       "192.168.1.226"
 #define SERVER_PORT     8081
 
 // ---- Camera tuning ----
