@@ -1,5 +1,10 @@
 # ESP32-CAM → Jetson image streaming
 
+Covers `firmware/` — the LAN streamer feeding the Jetson CV pipeline. Two other
+IDF projects live alongside it: `cloud_stream/` (same camera, HTTP-uploaded to a
+public VM so the feed can be watched remotely — see its own README) and
+`gimbal_test/` (pan/tilt servo bring-up).
+
 ## Architecture
 
 The ESP32-CAM (AI-Thinker board) only captures JPEG frames and pushes them over WiFi — it runs no CV. A separate machine runs a TCP server that receives frames; today that's a laptop for testing, eventually the Jetson Orin Nano.

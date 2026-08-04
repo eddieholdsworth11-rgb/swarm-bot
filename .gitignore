@@ -3,6 +3,14 @@ esp32Cam/firmware/managed_components/
 esp32Cam/firmware/sdkconfig
 esp32Cam/firmware/compile_commands.json
 esp32Cam/firmware/main/app_config.h
+esp32Cam/gimbal_test/build/
+esp32Cam/gimbal_test/sdkconfig
+esp32Cam/gimbal_test/compile_commands.json
+esp32Cam/cloud_stream/build/
+esp32Cam/cloud_stream/managed_components/
+esp32Cam/cloud_stream/sdkconfig
+esp32Cam/cloud_stream/compile_commands.json
+esp32Cam/cloud_stream/main/app_config.h
 esp32Cam/captures/
 jetson/faces/
 jetson/face_model/
